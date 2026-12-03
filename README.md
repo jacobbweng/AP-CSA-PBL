@@ -2,6 +2,7 @@ In your repo, click the green Code button → Codespaces tab → Create codespac
 In the terminal at the bottom, type:
 
 javac *.java
+
 java CoolingGUI
 
 Open the Ports tab next to the terminal, find port 6080, and click the globe icon. A new browser tab opens.
